@@ -1,0 +1,25 @@
+# Rahasia / variabel environment lokal — JANGAN pernah di-commit
+.env
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Output test
+reports/*
+!reports/.gitkeep
+screenshots/
+*.log
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

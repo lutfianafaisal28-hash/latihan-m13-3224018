@@ -1,0 +1,17 @@
+{
+  "valid_admin": {
+    "username": "admin",
+    "password_env": "TEST_PASS",
+    "expected_url": "/dashboard"
+  },
+  "invalid_password": {
+    "username": "admin",
+    "password": "password-salah",
+    "expected_message": "invalid"
+  },
+  "empty_form": {
+    "username": "",
+    "password": "",
+    "expected_message": "required"
+  }
+}

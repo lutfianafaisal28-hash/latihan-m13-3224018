@@ -1,0 +1,6 @@
+# Dependensi proyek automation testing — versi dipatok (reproducible)
+selenium>=4.27,<5
+pytest>=8.2,<9
+pytest-rerunfailures>=14,<15
+python-dotenv>=1.0,<2
+requests>=2.32,<3
